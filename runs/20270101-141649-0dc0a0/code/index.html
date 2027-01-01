@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Гра «21»</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <header class="game-header">
+      <p class="eyebrow">Карткова гра</p>
+      <h1>Гра «21»</h1>
+      <p class="description">Зіграйте три раунди проти комп’ютера. Перемагає той, хто набере більше очок.</p>
+    </header>
+
+    <section class="scoreboard" aria-label="Рахунок гри">
+      <div class="score-item">
+        <span id="player-name">Гравець</span>
+        <strong id="player-score">0</strong>
+      </div>
+      <span class="score-divider">:</span>
+      <div class="score-item">
+        <span>Комп’ютер</span>
+        <strong id="computer-score">0</strong>
+      </div>
+    </section>
+
+    <p id="round-info" class="round-info">Раунд 1 з 3</p>
+
+    <section class="players" aria-label="Карти гравців">
+      <article class="player-panel">
+        <h2 id="player-heading">Ваші карти</h2>
+        <ul id="player-cards" class="cards"></ul>
+      </article>
+      <article class="player-panel">
+        <h2>Карти комп’ютера</h2>
+        <ul id="computer-cards" class="cards"></ul>
+      </article>
+    </section>
+
+    <p id="game-message" class="game-message" role="status">Натисніть кнопку, щоб роздати карти.</p>
+    <button id="draw-button" class="draw-button" type="button">Зіграти раунд</button>
+  </main>
+</body>
+</html>

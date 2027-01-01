@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LabCheat</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="brand">
+          <div class="brand-mark">LC</div>
+          <div>
+            <h1>LabCheat</h1>
+            <span class="brand-sub">Лабораторні та звіти</span>
+          </div>
+        </div>
+        <button id="new-chat-btn" class="btn-new" type="button">+ Нова робота</button>
+      </div>
+
+      <div class="sidebar-label">Версії та історія</div>
+      <div id="history-list" class="history-list"></div>
+    </aside>
+
+    <main class="main" id="drop-zone">
+      <div id="drop-overlay" class="drop-overlay hidden">
+        <div class="drop-card">
+          <div class="drop-icon">DOCX</div>
+          <p>Відпусти файл, щоб прикріпити</p>
+          <span>Після цього можна дописати уточнення в полі нижче</span>
+        </div>
+      </div>
+
+      <header class="topbar">
+        <div class="topbar-info">
+          <h2>Чат генерації робіт</h2>
+          <span class="topbar-meta">Перетягни <code>.docx</code>, додай уточнення — отримай код, скріншот і звіт</span>
+        </div>
+        <button id="toggle-settings-btn" class="btn-ghost" type="button">Параметри</button>
+      </header>
+
+      <section id="settings-panel" class="settings-panel hidden">
+        <div class="settings-grid">
+          <label>
+            Режим
+            <select id="mode">
+              <option value="pipeline">Повний цикл (код + запуск + звіт)</option>
+              <option value="report_only">Тільки звіт (.docx)</option>
+            </select>
+          </label>
+          <label>
+            № роботи
+            <input id="work_number" type="number" min="1" placeholder="авто">
+          </label>
+          <label>
+            Варіант
+            <input id="variant" type="number" min="1" value="1">
+          </label>
+          <label>
+            Макс. спроб
+            <input id="max_retries" type="number" min="1" max="5" value="2">
+          </label>
+          <label>
+            Дисципліна
+            <input id="discipline" type="text" placeholder="Основи програмування">
+          </label>
+          <label>
+            Викладач
+            <input id="teacher" type="text">
+          </label>
+          <label>
+            Регалії
+            <input id="reglaments" type="text">
+          </label>
+          <label>
+            Модель LLM
+            <input id="model" type="text">
+          </label>
+          <label class="span-2">
+            Автовведення в консоль / prompt() (по одному рядку)
+            <textarea id="stdin_inputs" rows="2" placeholder="Olena&#10;20"></textarea>
+          </label>
+          <div class="span-2 switches">
+            <label class="switch-row">
+              <input id="auto_screenshot" type="checkbox" checked>
+              <span>Автоматично робити знімок термінала / інтерфейсу</span>
+            </label>
+            <label class="switch-row">
+              <input id="use_llm_parser" type="checkbox" checked>
+              <span>Структурувати умову через LLM API</span>
+            </label>
+          </div>
+          <div id="report-only-fields" class="settings-grid span-4 hidden">
+            <label class="span-2">
+              Тема звіту
+              <input id="theme" type="text" placeholder="Тема лабораторної">
+            </label>
+            <label>
+              Папка з кодом
+              <input id="code_dir" type="text" placeholder="runs/.../code">
+            </label>
+            <label>
+              Папка з фото
+              <input id="images_dir" type="text" placeholder="runs/.../images">
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <section id="messages" class="messages">
+        <div id="empty-state" class="empty-state">
+          <h3>Скинь методичку і напиши, що треба зробити</h3>
+          <p>Перетягни <code>.docx</code> прямо сюди або встав текст завдання. Потім можна докидати уточнення і створювати нові версії.</p>
+          <button id="empty-upload-btn" class="btn-outline" type="button">Обрати .docx файл</button>
+        </div>
+      </section>
+
+      <form id="chat-form" class="composer-wrap">
+        <div class="composer">
+          <div id="attachment-bar" class="attachment-bar hidden">
+            <span id="attachment-badge" class="chip"></span>
+            <button id="clear-attachment-btn" type="button" class="chip-close" title="Прибрати">&times;</button>
+          </div>
+          <div class="composer-row">
+            <label class="attach-btn" title="Прикріпити .docx">
+              <input id="file-input" type="file" accept=".docx" hidden>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/>
+              </svg>
+            </label>
+            <textarea
+              id="prompt-input"
+              rows="1"
+              placeholder="Опиши завдання або додай уточнення до прикріпленого файлу..."
+            ></textarea>
+            <button id="send-btn" class="btn-send" type="submit">Надіслати</button>
+          </div>
+        </div>
+      </form>
+    </main>
+  </div>
+
+  <div id="lightbox" class="lightbox hidden">
+    <img id="lightbox-img" src="" alt="Збільшений знімок">
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

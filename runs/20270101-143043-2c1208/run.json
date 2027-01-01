@@ -1,0 +1,48 @@
+{
+  "run_id": "20270101-143043-2c1208",
+  "updated_at": "2027-01-01T14:31:13.547881+00:00",
+  "status": "completed",
+  "error": null,
+  "source": "file",
+  "theme": "Типи даних у мові C#, введення та виведення інформації",
+  "work_number": 1,
+  "variant": 1,
+  "discipline": "Фронтенд-розробка",
+  "model": "openai/gpt-6-luna",
+  "attempt": 1,
+  "max_retries": 2,
+  "generated_files": [
+    "Program.cs"
+  ],
+  "main_file": "Program.cs",
+  "code_dir": "C:\\Users\\Acer\\PycharmProjects\\LabCheat\\runs\\20270101-143043-2c1208\\code",
+  "images_dir": "C:\\Users\\Acer\\PycharmProjects\\LabCheat\\runs\\20270101-143043-2c1208\\images",
+  "execution_ok": true,
+  "execution_mode": "csharp_csc",
+  "execution_summary": "Режим: csharp_csc\nКоманда: program.exe\nКод повернення: 0\nТривалість: 259 мс\nВивід:\n�ਪ���� ⨯?� �����:\nint: 5, System.Int32: 90\nfloat: 21,5, System.Single: 12,3\nvar: C#\n��� ���⢮७�� int � double: 5\n���� ���⢮७�� double � int: 90\nchecked: 10, unchecked: 2\nNullable int ��� ���祭��: False\n����?� .NET: 4.0.30319.42000\n\n����:\n1 - ����� ?�'�\n2 - ����� �?� �१ Parse\n3 - ����� �?� �१ TryParse\n4 - ������� ?�'� � �?�, ���������� �� 2\n0 - ������� ஡���\n��� ���?�: ����?�� ?�'�: ?�'� ���०���: Олена\n\n����:\n1 - ����� ?�'�\n2 - ����� �?� �१ Parse\n3 - ����� �?� �१ TryParse\n4 - ������� ?�'� � �?�, ���������� �� 2\n0 - ������� ஡���\n��� ���?�: ����?�� �?� (Parse): �?�, ���������� �� 2: 40\n\n����:\n1 - ����� ?�'�\n2 - ����� �?� �१ Parse\n3 - ����� �?� �१ TryParse\n4 - ������� ?�'� � �?�, ���������� �� 2\n0 - ������� ஡���\n��� ���?�: ����?�� �?� (TryParse): �������: ����?��� ����� �?�� �᫮.\n\n����:\n1 - ����� ?�'�\n2 - ����� �?� �१ Parse\n3 - ����� �?� �१ TryParse\n4 - ������� ?�'� � �?�, ���������� �� 2\n0 - ������� ஡���\n��� ���?�: ?�'�: Олена\n�?�, ���������� �� 2: 40\n\n����:\n1 - ����� ?�'�\n2 - ����� �?� �१ Parse\n3 - ����� �?� �१ TryParse\n4 - ������� ?�'� � �?�, ���������� �� 2\n0 - ������� ஡���\n��� ���?�: ������ �����襭�.\nЗбережено зображень: 1",
+  "stdin_used": [
+    "1",
+    "Олена",
+    "2",
+    "20",
+    "3",
+    "abc",
+    "4",
+    "0"
+  ],
+  "screenshots": [
+    "C:\\Users\\Acer\\PycharmProjects\\LabCheat\\runs\\20270101-143043-2c1208\\images\\console_output.png"
+  ],
+  "output_path": "C:\\Users\\Acer\\PycharmProjects\\LabCheat\\runs\\20270101-143043-2c1208\\result.docx",
+  "report_result": {
+    "status": "ok",
+    "output_path": "C:\\Users\\Acer\\PycharmProjects\\LabCheat\\runs\\20270101-143043-2c1208\\result.docx",
+    "template_path": "C:\\Users\\Acer\\PycharmProjects\\LabCheat\\res.docx",
+    "files_included": [
+      "Program.cs"
+    ],
+    "images_included": [
+      "console_output.png"
+    ]
+  }
+}

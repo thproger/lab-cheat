@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Гра 21: три раунди карт проти комп’ютера">
+  <title>Гра «21»</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game-container">
+    <header class="page-header">
+      <p class="eyebrow">Карткова гра</p>
+      <h1>Гра <span>«21»</span></h1>
+      <p class="subtitle">Зіграйте три раунди проти комп’ютера та наберіть більше очок.</p>
+    </header>
+
+    <section class="scoreboard" aria-label="Рахунок гри">
+      <div class="score-item">
+        <span class="score-label" id="player-name">Гравець</span>
+        <strong class="score-value" id="player-score">0</strong>
+        <span class="score-caption">очок</span>
+      </div>
+      <div class="round-indicator" aria-live="polite">
+        <span id="round-label">Раунд 1 із 3</span>
+        <div class="progress-track" aria-label="Перебіг гри">
+          <div class="progress-bar" id="progress-bar"></div>
+        </div>
+      </div>
+      <div class="score-item">
+        <span class="score-label">Комп’ютер</span>
+        <strong class="score-value" id="computer-score">0</strong>
+        <span class="score-caption">очок</span>
+      </div>
+    </section>
+
+    <section class="table" aria-label="Результати раундів">
+      <div class="table-heading">
+        <h2>Ваші карти</h2>
+        <h2>Карти комп’ютера</h2>
+      </div>
+      <div class="rounds" id="rounds" aria-live="polite">
+        <p class="empty-state" id="empty-state">Натисніть кнопку, щоб роздати карти.</p>
+      </div>
+    </section>
+
+    <div class="controls">
+      <button class="deal-button" id="deal-button" type="button">Роздати карти</button>
+      <button class="reset-button" id="reset-button" type="button" hidden>Зіграти ще раз</button>
+    </div>
+
+    <section class="result" id="result" aria-live="assertive" hidden>
+      <span class="result-icon" id="result-icon" aria-hidden="true">★</span>
+      <h2 id="result-title">Результат гри</h2>
+      <p id="result-message"></p>
+    </section>
+
+    <footer class="page-footer">Кожен раунд — по одній випадковій карті кожному гравцеві.</footer>
+  </main>
+</body>
+</html>

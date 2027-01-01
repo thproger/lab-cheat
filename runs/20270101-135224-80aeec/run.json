@@ -1,0 +1,34 @@
+{
+  "run_id": "20270101-135224-80aeec",
+  "updated_at": "2027-01-01T13:53:06.275039+00:00",
+  "status": "failed",
+  "error": "Файл шаблону не знайдено або це не .docx: C:\\Users\\Acer\\PycharmProjects\\LabCheat\\res.docx",
+  "source": "file",
+  "theme": "Лабораторна робота № 9\nJavaScript. Маніпулювання стилями CSS.",
+  "work_number": 9,
+  "variant": 1,
+  "discipline": "Фронтенд-розробка",
+  "model": "openai/gpt-6-luna",
+  "attempt": 1,
+  "max_retries": 2,
+  "generated_files": [
+    "index.html",
+    "styles.css",
+    "script.js"
+  ],
+  "main_file": "index.html",
+  "code_dir": "C:\\Users\\Acer\\PycharmProjects\\LabCheat\\runs\\20270101-135224-80aeec\\code",
+  "images_dir": "C:\\Users\\Acer\\PycharmProjects\\LabCheat\\runs\\20270101-135224-80aeec\\images",
+  "execution_ok": true,
+  "execution_mode": "static_web",
+  "execution_summary": "Режим: static_web\nКоманда: static_web_check\nКод повернення: 0\nТривалість: 0 мс\nВивід:\nПеревірено HTML-файлів: 1.\nJS-файлів знайдено: 1 (Node.js не встановлено — перевірено лише посилання).\nЗбережено зображень: 1",
+  "stdin_used": [],
+  "screenshots": [
+    "C:\\Users\\Acer\\PycharmProjects\\LabCheat\\runs\\20270101-135224-80aeec\\images\\console_output.png"
+  ],
+  "output_path": null,
+  "report_result": {
+    "status": "error",
+    "error": "Файл шаблону не знайдено або це не .docx: C:\\Users\\Acer\\PycharmProjects\\LabCheat\\res.docx"
+  }
+}

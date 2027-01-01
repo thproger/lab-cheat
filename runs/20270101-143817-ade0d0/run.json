@@ -1,0 +1,47 @@
+{
+  "run_id": "20270101-143817-ade0d0",
+  "updated_at": "2027-01-01T14:38:41.174975+00:00",
+  "status": "completed",
+  "error": null,
+  "source": "file",
+  "theme": "Типи даних у мові C#, введення та виведення інформації",
+  "work_number": 1,
+  "variant": 1,
+  "discipline": "Фронтенд-розробка",
+  "model": "openai/gpt-6-luna",
+  "attempt": 1,
+  "max_retries": 2,
+  "generated_files": [
+    "Program.cs"
+  ],
+  "main_file": "Program.cs",
+  "code_dir": "C:\\Users\\Acer\\PycharmProjects\\LabCheat\\runs\\20270101-143817-ade0d0\\code",
+  "images_dir": "C:\\Users\\Acer\\PycharmProjects\\LabCheat\\runs\\20270101-143817-ade0d0\\images",
+  "execution_ok": true,
+  "execution_mode": "csharp_csc",
+  "execution_summary": "Режим: csharp_csc\nКоманда: program.exe\nКод повернення: 0\nТривалість: 282 мс\nВивід:\n�ਪ���� ⨯?� ����� C# ? .NET:\nint: 20, System.Single: 1,75, double: 68,5, System.Boolean: True\nvar: ?������?� �ணࠬ���� �������祭��\n���⢮७��: int � double = 20; double � int = 68\nchecked byte: 100; unchecked byte: 44\nNullable int: null\n�����?��� ��⥬�: Microsoft Windows NT 6.2.9200.0\n����?� .NET: 4.0.30319.42000\n\n����:\n1 - ����� ?�'�\n2 - ����� �?� (Parse)\n3 - ����� �?� (TryParse)\n0 - ������� ஡���\n��� ���?�: \n����?�� ?�'�: �?��, Олена!\n\n����:\n1 - ����� ?�'�\n2 - ����� �?� (Parse)\n3 - ����� �?� (TryParse)\n0 - ������� ஡���\n��� ���?�: \n����?�� �?�: �?�: 21; �?�, ��?��襭�� 㤢?�?: 42\n\n����:\n1 - ����� ?�'�\n2 - ����� �?� (Parse)\n3 - ����� �?� (TryParse)\n0 - ������� ஡���\n��� ���?�: \n����?�� �?�: �������: ����?�� �?� �?��� �᫮�.\n\n����:\n1 - ����� ?�'�\n2 - ����� �?� (Parse)\n3 - ����� �?� (TryParse)\n0 - ������� ஡���\n��� ���?�: \n������ �����襭�.\nЗбережено зображень: 1",
+  "stdin_used": [
+    "1",
+    "Олена",
+    "2",
+    "21",
+    "3",
+    "abc",
+    "0"
+  ],
+  "screenshots": [
+    "C:\\Users\\Acer\\PycharmProjects\\LabCheat\\runs\\20270101-143817-ade0d0\\images\\console_output.png"
+  ],
+  "output_path": "C:\\Users\\Acer\\PycharmProjects\\LabCheat\\runs\\20270101-143817-ade0d0\\result.docx",
+  "report_result": {
+    "status": "ok",
+    "output_path": "C:\\Users\\Acer\\PycharmProjects\\LabCheat\\runs\\20270101-143817-ade0d0\\result.docx",
+    "template_path": "C:\\Users\\Acer\\PycharmProjects\\LabCheat\\res.docx",
+    "files_included": [
+      "Program.cs"
+    ],
+    "images_included": [
+      "console_output.png"
+    ]
+  }
+}
