@@ -1,7 +1,8 @@
 .env
-.venv
-runs
-.idea
-__pycache__
+/.venv/
+/.idea/
+/__pycache__/
 uv.lock
-*.docx
+res.docx
+lab.docx
+/runs/
