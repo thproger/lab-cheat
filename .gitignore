@@ -1,5 +1,7 @@
 .env
 .venv
 runs
+.idea
+__pycache__
 uv.lock
 *.docx
