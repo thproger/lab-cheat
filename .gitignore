@@ -1,8 +1,27 @@
+# Local environment and secrets
 .env
-/.venv/
-/.idea/
-/__pycache__/
-uv.lock
-res.docx
-lab.docx
+.env.*
+!.env.example
+
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE/editor settings
+.idea/
+.vscode/
+
+# Generated pipeline output
 /runs/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
